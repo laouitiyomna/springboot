@@ -1,0 +1,3 @@
+com\yomna\evenements\EvenementsApplication.class
+com\yomna\evenements\repos\EvenementRepository.class
+com\yomna\evenements\entities\Evenement.class
